@@ -1,16 +1,18 @@
-## Hi there 👋
+# Harish Nagappan S
 
-<!--
-**harishnagappans/harishnagappans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year B.E. Electronics and Communication Engineering student at Easwari Engineering College, graduating in 2027. I work on projects that connect sensors, microcontrollers and software, and I'm interested in embedded systems, IoT and software engineering roles.
 
-Here are some ideas to get you started:
+## Featured repository
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[AeroTwin](https://github.com/harishnagappans/AeroTwin-)** · A Python-based UAV digital twin and telemetry project with simulation models, a backend and a dashboard for visualising telemetry.
+
+## Engineering projects
+
+- **Floating River Water Level Monitoring and Prediction System** · Led the team as a Smart India Hackathon 2025 Grand Finalist. The project combines an ESP32-based floating sensor platform, cloud monitoring and water-level forecasting for early warning.
+- **Temperature-Aware Energy Management for Solar-Battery Microgrids** · Final-year project using a PIC16F877A to monitor temperature and electrical measurements and select between solar, battery and grid power.
+
+## Tools I use
+
+- **Programming** · C, Embedded C and Python
+- **Hardware** · ESP32, Arduino, Raspberry Pi and PIC16F877A
+- **Engineering tools** · KiCad, LTspice and MATLAB/Simulink
