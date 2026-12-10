@@ -16,7 +16,9 @@ I led a team developing a floating river-monitoring system for flood early warni
 
 - **Buoy hardware** · ESP32-S3, radar water-level sensing, GPS, 4G telemetry and microSD backup for field data collection.
 - **Website and cloud monitoring** · A web dashboard for viewing water-level readings and trends from the buoy.
-- **Machine learning and LLM** · Machine learning for water-level forecasting, with an LLM component on the software side.
+- **Forecasting and LLM briefing** · The reconstructed dashboard uses a three-hour trend forecast and exports a briefing prompt that can be used with an external LLM.
+
+[Project repository](https://github.com/harishnagappans/float-buoy) · [Interactive demo](https://harishnagappans.github.io/float-buoy/)
 
 ### Temperature-Aware Energy Management for Solar-Battery Microgrids
 
