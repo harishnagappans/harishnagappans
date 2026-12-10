@@ -8,8 +8,19 @@ I'm a final-year B.E. Electronics and Communication Engineering student at Easwa
 
 ## Engineering projects
 
-- **Floating River Water Level Monitoring and Prediction System** · Led the team as a Smart India Hackathon 2025 Grand Finalist. The project combines an ESP32-based floating sensor platform, cloud monitoring and water-level forecasting for early warning.
-- **Temperature-Aware Energy Management for Solar-Battery Microgrids** · Final-year project using a PIC16F877A to monitor temperature and electrical measurements and select between solar, battery and grid power.
+### Float Buoy | River Water Level Monitoring and Prediction
+
+**Smart India Hackathon 2025 Hardware Grand Finalist · Team Leader, TECHNO BRATS**
+
+I led a team developing a floating river-monitoring system for flood early warning. The project connects field hardware to a web dashboard so water-level readings and forecasts can be viewed remotely.
+
+- **Buoy hardware** · ESP32-S3, radar water-level sensing, GPS, 4G telemetry and microSD backup for field data collection.
+- **Website and cloud monitoring** · A web dashboard for viewing water-level readings and trends from the buoy.
+- **Machine learning and LLM** · Machine learning for water-level forecasting, with an LLM component on the software side.
+
+### Temperature-Aware Energy Management for Solar-Battery Microgrids
+
+Final-year project using a PIC16F877A to monitor temperature and electrical measurements and select between solar, battery and grid power.
 
 ## Tools I use
 
